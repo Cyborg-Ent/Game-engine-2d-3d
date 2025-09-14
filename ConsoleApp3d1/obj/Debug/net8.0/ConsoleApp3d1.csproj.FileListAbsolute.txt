@@ -1,0 +1,14 @@
+C:\Users\munit\source\repos\ConsoleApp3d1\bin\Debug\net8.0\ConsoleApp3d1.exe
+C:\Users\munit\source\repos\ConsoleApp3d1\bin\Debug\net8.0\ConsoleApp3d1.deps.json
+C:\Users\munit\source\repos\ConsoleApp3d1\bin\Debug\net8.0\ConsoleApp3d1.runtimeconfig.json
+C:\Users\munit\source\repos\ConsoleApp3d1\bin\Debug\net8.0\ConsoleApp3d1.dll
+C:\Users\munit\source\repos\ConsoleApp3d1\bin\Debug\net8.0\ConsoleApp3d1.pdb
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.AssemblyInfoInputs.cache
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.AssemblyInfo.cs
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.csproj.CoreCompileInputs.cache
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.dll
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\refint\ConsoleApp3d1.dll
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.pdb
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ConsoleApp3d1.genruntimeconfig.cache
+C:\Users\munit\source\repos\ConsoleApp3d1\obj\Debug\net8.0\ref\ConsoleApp3d1.dll
